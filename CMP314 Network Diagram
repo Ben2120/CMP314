@@ -1,9 +1,36 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Page-1" id="VK8xNmgVm-mmRras7F-_">
-    <mxGraphModel>
+    <mxGraphModel dx="1573" dy="1223" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
+        <mxCell id="rIn26skP9utM060YkNwM-5" edge="1" parent="1" source="rIn26skP9utM060YkNwM-1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=none;endFill=0;endSize=7;" target="rIn26skP9utM060YkNwM-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rIn26skP9utM060YkNwM-1" parent="1" style="strokeColor=#ffffff;sketch=0;html=1;pointerEvents=1;dashed=0;fillColor=#036897;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;shape=mxgraph.cisco.routers.router;labelPerimeter=1;" value="ACME Router 192.168.0.238" vertex="1">
+          <mxGeometry height="53" width="78" x="-85" y="-47" as="geometry" />
+        </mxCell>
+        <mxCell id="rIn26skP9utM060YkNwM-2" parent="1" style="strokeColor=#ffffff;sketch=0;html=1;pointerEvents=1;dashed=0;fillColor=#036897;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;shape=mxgraph.cisco.routers.router;labelPerimeter=1;" value="Router 1 - 1.1.1.1 192.168.0.193" vertex="1">
+          <mxGeometry height="53" width="78" x="229" y="-47" as="geometry" />
+        </mxCell>
+        <mxCell id="rIn26skP9utM060YkNwM-7" edge="1" parent="1" source="rIn26skP9utM060YkNwM-3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=none;endFill=0;endSize=7;" target="rIn26skP9utM060YkNwM-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rIn26skP9utM060YkNwM-3" parent="1" style="strokeColor=#ffffff;sketch=0;html=1;pointerEvents=1;dashed=0;fillColor=#036897;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;shape=mxgraph.cisco.routers.router;labelPerimeter=1;" value="Router 2 - OSPF ID: 2.2.2.2 IP:192.168.0.226" vertex="1">
+          <mxGeometry height="53" width="78" x="229" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="rIn26skP9utM060YkNwM-4" parent="1" style="strokeColor=#ffffff;sketch=0;html=1;pointerEvents=1;dashed=0;fillColor=#036897;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;shape=mxgraph.cisco.routers.router;labelPerimeter=1;" value="Router 3 OSPF ID: 3 3.3.3.3 IP: 192.168.0.230" vertex="1">
+          <mxGeometry height="53" width="74" x="231" y="311" as="geometry" />
+        </mxCell>
+        <mxCell id="rIn26skP9utM060YkNwM-6" edge="1" parent="1" source="rIn26skP9utM060YkNwM-2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=none;endFill=0;endSize=7;" target="rIn26skP9utM060YkNwM-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rIn26skP9utM060YkNwM-13" edge="1" parent="1" source="rIn26skP9utM060YkNwM-12" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=none;endFill=0;endSize=7;" target="rIn26skP9utM060YkNwM-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rIn26skP9utM060YkNwM-12" parent="1" style="strokeColor=#ffffff;sketch=0;html=1;pointerEvents=1;dashed=0;fillColor=#036897;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;shape=mxgraph.cisco.security.router_firewall;labelPerimeter=1;" value="Router 4 - Suspected Firewall OSPF ID: 4.4.4.4 IP: 192.168.0.234" vertex="1">
+          <mxGeometry height="62" width="78" x="229" y="530" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
