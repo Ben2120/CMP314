@@ -24,11 +24,22 @@
             <mxPoint x="85" y="51" as="offset" />
           </mxGeometry>
         </mxCell>
+        <mxCell id="D6w2Z3FEMN6tn2XtNaiE-67" connectable="0" parent="rIn26skP9utM060YkNwM-5" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=9;fontStyle=0" value="eth3 .237" vertex="1">
+          <mxGeometry relative="1" x="0.8824" y="1" as="geometry">
+            <mxPoint x="27" y="3" as="offset" />
+          </mxGeometry>
+        </mxCell>
         <mxCell id="rIn26skP9utM060YkNwM-1" parent="1" style="strokeColor=#ffffff;sketch=0;html=1;pointerEvents=1;dashed=0;fillColor=#036897;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;shape=mxgraph.cisco.routers.router;labelPerimeter=1;" value="ACME Router 6.6.6.6&lt;div&gt;Ports open: 23, 80, 443&lt;/div&gt;" vertex="1">
           <mxGeometry height="53" width="78" x="208" y="-216" as="geometry" />
         </mxCell>
         <mxCell id="D6w2Z3FEMN6tn2XtNaiE-59" edge="1" parent="1" source="rIn26skP9utM060YkNwM-2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=none;endFill=0;endSize=7;" target="D6w2Z3FEMN6tn2XtNaiE-3">
-          <mxGeometry relative="1" as="geometry" />
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="157" y="135.6" />
+              <mxPoint x="304" y="135.6" />
+              <mxPoint x="304" y="48" />
+            </Array>
+          </mxGeometry>
         </mxCell>
         <mxCell id="rIn26skP9utM060YkNwM-2" parent="1" style="strokeColor=#ffffff;sketch=0;html=1;pointerEvents=1;dashed=0;fillColor=#036897;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;shape=mxgraph.cisco.routers.router;labelPerimeter=1;" value="Router 1 - 1.1.1.1&amp;nbsp;&lt;div&gt;Ports open: 22, 23, 80 &amp;amp; 443&lt;/div&gt;" vertex="1">
           <mxGeometry height="53" width="78" x="118" y="-25" as="geometry" />
@@ -90,7 +101,7 @@
             <mxPoint x="1" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="D6w2Z3FEMN6tn2XtNaiE-1" parent="1" style="strokeColor=#ffffff;sketch=0;html=1;pointerEvents=1;dashed=0;fillColor=#036897;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;shape=mxgraph.cisco.switches.workgroup_switch;labelPerimeter=1;" value="ACME LAN (eth2)&amp;nbsp;&lt;div&gt;192.168.0.236/30&lt;/div&gt;&lt;div&gt;No hosts discovered&lt;/div&gt;" vertex="1">
+        <mxCell id="D6w2Z3FEMN6tn2XtNaiE-1" parent="1" style="strokeColor=#ffffff;sketch=0;html=1;pointerEvents=1;dashed=0;fillColor=#036897;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;shape=mxgraph.cisco.switches.workgroup_switch;labelPerimeter=1;" value="ACME LAN (eth2)&amp;nbsp;&lt;div&gt;192.168.0.160/27&lt;/div&gt;&lt;div&gt;No hosts discovered&lt;/div&gt;" vertex="1">
           <mxGeometry height="50" width="101" x="270" y="-384" as="geometry" />
         </mxCell>
         <mxCell id="D6w2Z3FEMN6tn2XtNaiE-2" parent="1" style="strokeColor=#ffffff;sketch=0;html=1;pointerEvents=1;dashed=0;fillColor=#036897;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;shape=mxgraph.cisco.switches.workgroup_switch;labelPerimeter=1;" value="R1 LAN (eth0)&amp;nbsp;&lt;div&gt;192.168.0.192/27 | .193 - .222&lt;/div&gt;" vertex="1">
