@@ -1,35 +1,234 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Page-1" id="VK8xNmgVm-mmRras7F-_">
-    <mxGraphModel dx="1573" dy="1223" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="3359" dy="2468" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="rIn26skP9utM060YkNwM-5" edge="1" parent="1" source="rIn26skP9utM060YkNwM-1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=none;endFill=0;endSize=7;" target="rIn26skP9utM060YkNwM-2">
+        <mxCell id="rIn26skP9utM060YkNwM-5" edge="1" parent="1" source="rIn26skP9utM060YkNwM-1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=none;endFill=0;endSize=7;" target="rIn26skP9utM060YkNwM-2" value="192.168.0.236/30">
+          <mxGeometry relative="1" x="0.2536" y="-2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="D6w2Z3FEMN6tn2XtNaiE-36" connectable="0" parent="rIn26skP9utM060YkNwM-5" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=9;" value="eth2 192.168.0.161" vertex="1">
+          <mxGeometry relative="1" x="-0.8845" y="-2" as="geometry">
+            <mxPoint x="125" y="-29" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="D6w2Z3FEMN6tn2XtNaiE-37" connectable="0" parent="rIn26skP9utM060YkNwM-5" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=9;" value="eth3 .238" vertex="1">
+          <mxGeometry relative="1" x="-0.9167" as="geometry">
+            <mxPoint x="-16" y="17" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="D6w2Z3FEMN6tn2XtNaiE-38" connectable="0" parent="rIn26skP9utM060YkNwM-5" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=9;" value="eth2 172.16.221.16/24" vertex="1">
+          <mxGeometry relative="1" x="0.8482" as="geometry">
+            <mxPoint x="85" y="51" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rIn26skP9utM060YkNwM-1" parent="1" style="strokeColor=#ffffff;sketch=0;html=1;pointerEvents=1;dashed=0;fillColor=#036897;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;shape=mxgraph.cisco.routers.router;labelPerimeter=1;" value="ACME Router 6.6.6.6&lt;div&gt;Ports open: 23, 80, 443&lt;/div&gt;" vertex="1">
+          <mxGeometry height="53" width="78" x="208" y="-216" as="geometry" />
+        </mxCell>
+        <mxCell id="D6w2Z3FEMN6tn2XtNaiE-59" edge="1" parent="1" source="rIn26skP9utM060YkNwM-2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=none;endFill=0;endSize=7;" target="D6w2Z3FEMN6tn2XtNaiE-3">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="rIn26skP9utM060YkNwM-1" parent="1" style="strokeColor=#ffffff;sketch=0;html=1;pointerEvents=1;dashed=0;fillColor=#036897;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;shape=mxgraph.cisco.routers.router;labelPerimeter=1;" value="ACME Router 192.168.0.238" vertex="1">
-          <mxGeometry height="53" width="78" x="-85" y="-47" as="geometry" />
+        <mxCell id="rIn26skP9utM060YkNwM-2" parent="1" style="strokeColor=#ffffff;sketch=0;html=1;pointerEvents=1;dashed=0;fillColor=#036897;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;shape=mxgraph.cisco.routers.router;labelPerimeter=1;" value="Router 1 - 1.1.1.1&amp;nbsp;&lt;div&gt;Ports open: 22, 23, 80 &amp;amp; 443&lt;/div&gt;" vertex="1">
+          <mxGeometry height="53" width="78" x="118" y="-25" as="geometry" />
         </mxCell>
-        <mxCell id="rIn26skP9utM060YkNwM-2" parent="1" style="strokeColor=#ffffff;sketch=0;html=1;pointerEvents=1;dashed=0;fillColor=#036897;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;shape=mxgraph.cisco.routers.router;labelPerimeter=1;" value="Router 1 - 1.1.1.1 192.168.0.193" vertex="1">
-          <mxGeometry height="53" width="78" x="229" y="-47" as="geometry" />
+        <mxCell id="rIn26skP9utM060YkNwM-7" edge="1" parent="1" source="rIn26skP9utM060YkNwM-3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=none;endFill=0;endSize=7;" target="rIn26skP9utM060YkNwM-4" value="192.168.0.228/30">
+          <mxGeometry relative="1" x="-0.0346" y="-6" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
         </mxCell>
-        <mxCell id="rIn26skP9utM060YkNwM-7" edge="1" parent="1" source="rIn26skP9utM060YkNwM-3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=none;endFill=0;endSize=7;" target="rIn26skP9utM060YkNwM-4">
+        <mxCell id="D6w2Z3FEMN6tn2XtNaiE-46" connectable="0" parent="rIn26skP9utM060YkNwM-7" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=9;" value="eth2 .229" vertex="1">
+          <mxGeometry relative="1" x="-0.921" y="2" as="geometry">
+            <mxPoint x="-70" y="-44" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="D6w2Z3FEMN6tn2XtNaiE-47" connectable="0" parent="rIn26skP9utM060YkNwM-7" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=9;fontStyle=2" value="eth0 .230" vertex="1">
+          <mxGeometry relative="1" x="0.8568" y="1" as="geometry">
+            <mxPoint x="28" y="2" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rIn26skP9utM060YkNwM-3" parent="1" style="strokeColor=#ffffff;sketch=0;html=1;pointerEvents=1;dashed=0;fillColor=#036897;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;shape=mxgraph.cisco.routers.router;labelPerimeter=1;" value="Router 2 - 2.2.2.2&amp;nbsp;&lt;div&gt;Ports open: 23, 80, 443&lt;/div&gt;" vertex="1">
+          <mxGeometry height="53" width="78" x="-30" y="159" as="geometry" />
+        </mxCell>
+        <mxCell id="rIn26skP9utM060YkNwM-4" parent="1" style="strokeColor=#ffffff;sketch=0;html=1;pointerEvents=1;dashed=0;fillColor=#036897;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;shape=mxgraph.cisco.routers.router;labelPerimeter=1;" value="Router 3 OSPF ID: &amp;nbsp;3.3.3.3&lt;div&gt;Ports open: 23, 80, 443&lt;/div&gt;" vertex="1">
+          <mxGeometry height="53" width="74" x="-28" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="rIn26skP9utM060YkNwM-6" edge="1" parent="1" source="rIn26skP9utM060YkNwM-2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=none;endFill=0;endSize=7;" target="rIn26skP9utM060YkNwM-3" value="192.168.0.224/30">
+          <mxGeometry relative="1" x="0.5084" y="-4" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="D6w2Z3FEMN6tn2XtNaiE-44" connectable="0" parent="rIn26skP9utM060YkNwM-6" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=9;" value="eth0 .226" vertex="1">
+          <mxGeometry relative="1" x="0.9136" y="-2" as="geometry">
+            <mxPoint x="30" y="2" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rIn26skP9utM060YkNwM-13" edge="1" parent="1" source="rIn26skP9utM060YkNwM-12" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=none;endFill=0;endSize=7;" target="rIn26skP9utM060YkNwM-4" value="192.168.0.232/30">
+          <mxGeometry relative="1" x="-0.062" y="3" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="D6w2Z3FEMN6tn2XtNaiE-49" connectable="0" parent="rIn26skP9utM060YkNwM-13" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=9;" value="eth2 .233" vertex="1">
+          <mxGeometry relative="1" x="0.8796" y="-2" as="geometry">
+            <mxPoint x="47" y="-46" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="D6w2Z3FEMN6tn2XtNaiE-50" connectable="0" parent="rIn26skP9utM060YkNwM-13" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=9;" value="n/a .234" vertex="1">
+          <mxGeometry relative="1" x="-0.8716" y="1" as="geometry">
+            <mxPoint x="25" y="3" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rIn26skP9utM060YkNwM-12" parent="1" style="strokeColor=#ffffff;sketch=0;html=1;pointerEvents=1;dashed=0;fillColor=#036897;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;shape=mxgraph.cisco.security.router_firewall;labelPerimeter=1;" value="Router 4 - Suspected Firewall ABR&lt;div&gt;OSPF ID: 5.5.5.5&amp;nbsp;&lt;div&gt;IP: 192.168.0.234&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="62" width="78" x="-30" y="670" as="geometry" />
+        </mxCell>
+        <mxCell id="D6w2Z3FEMN6tn2XtNaiE-12" edge="1" parent="1" source="D6w2Z3FEMN6tn2XtNaiE-1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=none;endFill=0;endSize=7;" target="rIn26skP9utM060YkNwM-1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="rIn26skP9utM060YkNwM-3" parent="1" style="strokeColor=#ffffff;sketch=0;html=1;pointerEvents=1;dashed=0;fillColor=#036897;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;shape=mxgraph.cisco.routers.router;labelPerimeter=1;" value="Router 2 - OSPF ID: 2.2.2.2 IP:192.168.0.226" vertex="1">
-          <mxGeometry height="53" width="78" x="229" y="130" as="geometry" />
+        <mxCell id="D6w2Z3FEMN6tn2XtNaiE-33" connectable="0" parent="D6w2Z3FEMN6tn2XtNaiE-12" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="192.168.0.160/27" vertex="1">
+          <mxGeometry relative="1" x="0.6619" y="1" as="geometry">
+            <mxPoint x="1" as="offset" />
+          </mxGeometry>
         </mxCell>
-        <mxCell id="rIn26skP9utM060YkNwM-4" parent="1" style="strokeColor=#ffffff;sketch=0;html=1;pointerEvents=1;dashed=0;fillColor=#036897;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;shape=mxgraph.cisco.routers.router;labelPerimeter=1;" value="Router 3 OSPF ID: 3 3.3.3.3 IP: 192.168.0.230" vertex="1">
-          <mxGeometry height="53" width="74" x="231" y="311" as="geometry" />
+        <mxCell id="D6w2Z3FEMN6tn2XtNaiE-1" parent="1" style="strokeColor=#ffffff;sketch=0;html=1;pointerEvents=1;dashed=0;fillColor=#036897;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;shape=mxgraph.cisco.switches.workgroup_switch;labelPerimeter=1;" value="ACME LAN (eth2)&amp;nbsp;&lt;div&gt;192.168.0.236/30&lt;/div&gt;&lt;div&gt;No hosts discovered&lt;/div&gt;" vertex="1">
+          <mxGeometry height="50" width="101" x="270" y="-384" as="geometry" />
         </mxCell>
-        <mxCell id="rIn26skP9utM060YkNwM-6" edge="1" parent="1" source="rIn26skP9utM060YkNwM-2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=none;endFill=0;endSize=7;" target="rIn26skP9utM060YkNwM-3">
+        <mxCell id="D6w2Z3FEMN6tn2XtNaiE-2" parent="1" style="strokeColor=#ffffff;sketch=0;html=1;pointerEvents=1;dashed=0;fillColor=#036897;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;shape=mxgraph.cisco.switches.workgroup_switch;labelPerimeter=1;" value="R1 LAN (eth0)&amp;nbsp;&lt;div&gt;192.168.0.192/27 | .193 - .222&lt;/div&gt;" vertex="1">
+          <mxGeometry height="50" width="101" x="-259" y="-115" as="geometry" />
+        </mxCell>
+        <mxCell id="D6w2Z3FEMN6tn2XtNaiE-3" parent="1" style="strokeColor=#ffffff;sketch=0;html=1;pointerEvents=1;dashed=0;fillColor=#036897;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;shape=mxgraph.cisco.switches.workgroup_switch;labelPerimeter=1;" value="R1 eth2 (OSPF stub) 172.16.221.0/24&amp;nbsp;" vertex="1">
+          <mxGeometry height="50" width="101" x="412" y="23" as="geometry" />
+        </mxCell>
+        <mxCell id="D6w2Z3FEMN6tn2XtNaiE-4" parent="1" style="strokeColor=#ffffff;sketch=0;html=1;pointerEvents=1;dashed=0;fillColor=#036897;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;shape=mxgraph.cisco.switches.workgroup_switch;labelPerimeter=1;" value="192.168.0.64/27" vertex="1">
+          <mxGeometry height="50" width="101" x="-110" y="905" as="geometry" />
+        </mxCell>
+        <mxCell id="D6w2Z3FEMN6tn2XtNaiE-5" edge="1" parent="1" source="rIn26skP9utM060YkNwM-12" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=none;endFill=0;endSize=7;dashed=1;followTerminals=0;startArrow=none;startFill=0;" target="D6w2Z3FEMN6tn2XtNaiE-4">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="rIn26skP9utM060YkNwM-13" edge="1" parent="1" source="rIn26skP9utM060YkNwM-12" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=none;endFill=0;endSize=7;" target="rIn26skP9utM060YkNwM-4">
+        <mxCell id="D6w2Z3FEMN6tn2XtNaiE-11" edge="1" parent="1" source="D6w2Z3FEMN6tn2XtNaiE-2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=none;endFill=0;endSize=7;" target="rIn26skP9utM060YkNwM-2">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-132.1" y="-90" />
+              <mxPoint x="-132.1" y="1.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="D6w2Z3FEMN6tn2XtNaiE-42" connectable="0" parent="D6w2Z3FEMN6tn2XtNaiE-11" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=9;" value="eth0 192.168.0.193/27" vertex="1">
+          <mxGeometry relative="1" x="0.8846" y="2" as="geometry">
+            <mxPoint x="-20" y="-27" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="D6w2Z3FEMN6tn2XtNaiE-43" connectable="0" parent="D6w2Z3FEMN6tn2XtNaiE-11" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=9;" value="eth1 .225" vertex="1">
+          <mxGeometry relative="1" x="0.8781" y="1" as="geometry">
+            <mxPoint x="-12" y="11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="D6w2Z3FEMN6tn2XtNaiE-13" parent="1" style="strokeColor=#ffffff;sketch=0;html=1;pointerEvents=1;dashed=0;fillColor=#036897;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;shape=mxgraph.cisco.switches.workgroup_switch;labelPerimeter=1;" value="R2 LAN (eth1)&amp;nbsp;&lt;div&gt;192.168.0.32/27 | .33 - .62&lt;/div&gt;" vertex="1">
+          <mxGeometry height="50" width="101" x="323" y="189" as="geometry" />
+        </mxCell>
+        <mxCell id="D6w2Z3FEMN6tn2XtNaiE-14" edge="1" parent="1" source="D6w2Z3FEMN6tn2XtNaiE-13" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=none;endFill=0;endSize=7;" target="rIn26skP9utM060YkNwM-3">
+          <mxGeometry relative="1" x="0.0092" as="geometry">
+            <Array as="points">
+              <mxPoint x="185.5" y="216.3" />
+              <mxPoint x="185.5" y="185.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="D6w2Z3FEMN6tn2XtNaiE-45" connectable="0" parent="D6w2Z3FEMN6tn2XtNaiE-14" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=9;" value="eth1 192.168.0.33/27" vertex="1">
+          <mxGeometry relative="1" x="0.8927" as="geometry">
+            <mxPoint x="37" y="11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="D6w2Z3FEMN6tn2XtNaiE-15" parent="1" style="strokeColor=#ffffff;sketch=0;html=1;pointerEvents=1;dashed=0;fillColor=#036897;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;shape=mxgraph.cisco.switches.workgroup_switch;labelPerimeter=1;" value="R3 LAN (eth1)&amp;nbsp;&lt;div&gt;192.168.0.128/27 | .129 - .158&amp;nbsp;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="50" width="101" x="-351" y="411.5" as="geometry" />
+        </mxCell>
+        <mxCell id="D6w2Z3FEMN6tn2XtNaiE-16" edge="1" parent="1" source="D6w2Z3FEMN6tn2XtNaiE-15" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=none;endFill=0;endSize=7;" target="rIn26skP9utM060YkNwM-4">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="rIn26skP9utM060YkNwM-12" parent="1" style="strokeColor=#ffffff;sketch=0;html=1;pointerEvents=1;dashed=0;fillColor=#036897;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;shape=mxgraph.cisco.security.router_firewall;labelPerimeter=1;" value="Router 4 - Suspected Firewall OSPF ID: 4.4.4.4 IP: 192.168.0.234" vertex="1">
-          <mxGeometry height="62" width="78" x="229" y="530" as="geometry" />
+        <mxCell id="D6w2Z3FEMN6tn2XtNaiE-48" connectable="0" parent="D6w2Z3FEMN6tn2XtNaiE-16" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=9;" value="eth1 192.168.0.129/27" vertex="1">
+          <mxGeometry relative="1" x="0.8306" as="geometry">
+            <mxPoint x="-37" y="-13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="D6w2Z3FEMN6tn2XtNaiE-19" edge="1" parent="1" source="D6w2Z3FEMN6tn2XtNaiE-18" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=none;endFill=0;endSize=7;" target="D6w2Z3FEMN6tn2XtNaiE-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="D6w2Z3FEMN6tn2XtNaiE-18" parent="1" style="strokeColor=#ffffff;sketch=0;html=1;pointerEvents=1;dashed=0;fillColor=#036897;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;shape=mxgraph.cisco.servers.file_server;labelPerimeter=1;" value="Ubuntu 14.04 File Server&amp;nbsp;&lt;div&gt;192.168.0.210/27(admin-virtual-machine)&lt;/div&gt;&lt;div&gt;Ports open: 22, 111, 2049&lt;/div&gt;" vertex="1">
+          <mxGeometry height="57.99999999999999" width="43" x="-360" y="-380" as="geometry" />
+        </mxCell>
+        <mxCell id="D6w2Z3FEMN6tn2XtNaiE-21" edge="1" parent="1" source="D6w2Z3FEMN6tn2XtNaiE-20" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=none;endFill=0;endSize=7;" target="D6w2Z3FEMN6tn2XtNaiE-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="D6w2Z3FEMN6tn2XtNaiE-20" parent="1" style="sketch=0;html=1;pointerEvents=1;dashed=0;fillColor=#036897;strokeColor=#ffffff;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;shape=mxgraph.cisco.computers_and_peripherals.workstation;labelPerimeter=1;" value="Kali Linux (audit host) 192.168.0.200/27" vertex="1">
+          <mxGeometry height="62" width="83" x="-589" y="-200" as="geometry" />
+        </mxCell>
+        <mxCell id="D6w2Z3FEMN6tn2XtNaiE-23" edge="1" parent="1" source="D6w2Z3FEMN6tn2XtNaiE-22" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=none;endFill=0;endSize=7;" target="D6w2Z3FEMN6tn2XtNaiE-13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="D6w2Z3FEMN6tn2XtNaiE-22" parent="1" style="strokeColor=#ffffff;sketch=0;html=1;pointerEvents=1;dashed=0;fillColor=#036897;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;shape=mxgraph.cisco.servers.file_server;labelPerimeter=1;" value="Ubuntu Server&amp;nbsp;&lt;div&gt;192.168.0.34/27&lt;/div&gt;&lt;div&gt;Ports open: 22, 111, 2049&lt;/div&gt;" vertex="1">
+          <mxGeometry height="57.99999999999999" width="43" x="615" y="185" as="geometry" />
+        </mxCell>
+        <mxCell id="D6w2Z3FEMN6tn2XtNaiE-24" parent="1" style="strokeColor=#ffffff;sketch=0;html=1;pointerEvents=1;dashed=0;fillColor=#036897;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;shape=mxgraph.cisco.servers.file_server;labelPerimeter=1;" value="Ubuntu Server&amp;nbsp;&lt;div&gt;192.168.0.130/27&lt;/div&gt;&lt;div&gt;Ports open: 22, 111, 2049&lt;/div&gt;" vertex="1">
+          <mxGeometry height="57.99999999999999" width="43" x="-601" y="416" as="geometry" />
+        </mxCell>
+        <mxCell id="D6w2Z3FEMN6tn2XtNaiE-25" edge="1" parent="1" source="D6w2Z3FEMN6tn2XtNaiE-24" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.149;entryY=0.53;entryDx=0;entryDy=0;entryPerimeter=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=none;endFill=0;endSize=7;" target="D6w2Z3FEMN6tn2XtNaiE-15">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="D6w2Z3FEMN6tn2XtNaiE-29" edge="1" parent="1" source="D6w2Z3FEMN6tn2XtNaiE-26" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=none;endFill=0;endSize=7;dashed=1;" target="rIn26skP9utM060YkNwM-12">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="9" y="817.7" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="D6w2Z3FEMN6tn2XtNaiE-26" parent="1" style="strokeColor=#ffffff;sketch=0;html=1;pointerEvents=1;dashed=0;fillColor=#036897;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;shape=mxgraph.cisco.switches.workgroup_switch;labelPerimeter=1;" value="192.168.0.96/27" vertex="1">
+          <mxGeometry height="50" width="101" x="189" y="816" as="geometry" />
+        </mxCell>
+        <mxCell id="D6w2Z3FEMN6tn2XtNaiE-31" parent="1" style="strokeColor=#ffffff;sketch=0;html=1;pointerEvents=1;dashed=0;fillColor=#036897;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;shape=mxgraph.cisco.servers.www_server;labelPerimeter=1;" value="Web Server&lt;div&gt;192.168.0.242&lt;/div&gt;&lt;div&gt;Ports open: 22, 80&lt;/div&gt;" vertex="1">
+          <mxGeometry height="67" width="66" x="239" y="628" as="geometry" />
+        </mxCell>
+        <mxCell id="D6w2Z3FEMN6tn2XtNaiE-51" edge="1" parent="1" source="D6w2Z3FEMN6tn2XtNaiE-31" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=none;endFill=0;endSize=7;dashed=1;" target="rIn26skP9utM060YkNwM-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="D6w2Z3FEMN6tn2XtNaiE-60" connectable="0" parent="D6w2Z3FEMN6tn2XtNaiE-51" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="192.168.0.240/30" vertex="1">
+          <mxGeometry relative="1" x="-0.1011" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="D6w2Z3FEMN6tn2XtNaiE-61" connectable="0" parent="D6w2Z3FEMN6tn2XtNaiE-51" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;" value=".241" vertex="1">
+          <mxGeometry relative="1" x="0.9169" as="geometry">
+            <mxPoint x="7" y="13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="D6w2Z3FEMN6tn2XtNaiE-53" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=30;fontColor=#1B1F24;fontStyle=0" value="ACME Inc. Router Network Diagram OSPF Area 0" vertex="1">
+          <mxGeometry height="127" width="758.5" x="-322" y="-572" as="geometry" />
+        </mxCell>
+        <mxCell id="D6w2Z3FEMN6tn2XtNaiE-63" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="" vertex="1">
+          <mxGeometry height="166" width="415" x="-561" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="D6w2Z3FEMN6tn2XtNaiE-55" edge="1" parent="1" source="D6w2Z3FEMN6tn2XtNaiE-54" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;rounded=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=none;endFill=0;endSize=7;" value="">
+          <mxGeometry relative="1" width="120" as="geometry">
+            <Array as="points" />
+            <mxPoint x="-303" y="95" as="sourcePoint" />
+            <mxPoint x="-183" y="95" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="D6w2Z3FEMN6tn2XtNaiE-64" edge="1" parent="1" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;rounded=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=none;endFill=0;endSize=7;" target="D6w2Z3FEMN6tn2XtNaiE-54" value="">
+          <mxGeometry relative="1" width="120" as="geometry">
+            <Array as="points" />
+            <mxPoint x="-303" y="95" as="sourcePoint" />
+            <mxPoint x="-183" y="95" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="D6w2Z3FEMN6tn2XtNaiE-54" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="&lt;br&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;CONFIRMED LINK:&amp;nbsp;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;Reached via firewall (not confirmed):&amp;nbsp;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="166" width="377.5" x="-594" y="12" as="geometry" />
+        </mxCell>
+        <mxCell id="D6w2Z3FEMN6tn2XtNaiE-62" edge="1" parent="1" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;rounded=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=none;endFill=0;endSize=7;dashed=1;" value="">
+          <mxGeometry relative="1" width="120" as="geometry">
+            <Array as="points" />
+            <mxPoint x="-268.5" y="134" as="sourcePoint" />
+            <mxPoint x="-148.5" y="134" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
       </root>
     </mxGraphModel>
